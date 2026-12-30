@@ -1,0 +1,6 @@
+{
+  "name": "SHRI AI",
+  "description": "Futuristic personal AI assistant inspired by JARVIS with Gemini AI chat, Hindi/English/Hinglish voice interaction, smart dashboard, reminders, and quick utilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

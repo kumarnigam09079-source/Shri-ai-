@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">SHRI AI</string>
+    <string name="app_tagline">NEURAL PERSONAL ASSISTANT</string>
+    <string name="splash_initializing">INITIALIZING NEURAL CORE</string>
+    <string name="splash_ready">SYSTEMS ONLINE</string>
+
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_controls">Controls</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_history">Logs</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="status_online">ONLINE</string>
+    <string name="status_listening">LISTENING</string>
+    <string name="status_thinking">PROCESSING</string>
+    <string name="status_speaking">SPEAKING</string>
+    <string name="status_error">ALERT</string>
+
+    <string name="cd_shri_logo">SHRI AI logo</string>
+    <string name="cd_voice_orb">Tap to activate SHRI AI voice assistant</string>
+    <string name="cd_mic_button">Microphone voice command</string>
+    <string name="cd_stop_speaking">Stop speaking</string>
+    <string name="cd_mute_voice">Toggle voice mute</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_new_chat">Start new chat</string>
+    <string name="cd_clear_chat">Clear current chat</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_copy_message">Copy response</string>
+    <string name="cd_speak_message">Read response aloud</string>
+    <string name="cd_delete_item">Delete item</string>
+    <string name="cd_add_reminder">Add reminder</string>
+
+    <string name="reminder_channel_name">SHRI AI Reminders</string>
+    <string name="reminder_channel_description">Notifications for personal reminders created with SHRI AI</string>
+    <string name="device_admin_label">SHRI AI Screen Lock</string>
+    <string name="device_admin_description">Allows SHRI AI to lock your screen only when you request it via voice or command.</string>
+    <string name="accessibility_service_label">SHRI AI Scroll Control</string>
+    <string name="accessibility_service_description">Lets SHRI AI scroll Instagram Reels, YouTube Shorts, and apps only when you speak or tap a scroll command. Never reads private screen content or likes/comments/follows automatically.</string>
+    <string name="notification_listener_label">SHRI AI Notification Reader</string>
+</resources>
